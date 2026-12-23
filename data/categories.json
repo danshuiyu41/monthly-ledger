@@ -1,0 +1,266 @@
+[
+  {
+    "category_id": "C001",
+    "parent_id": "",
+    "name": "餐饮",
+    "category_type": "支出",
+    "budget_controlled": true,
+    "status": "有效"
+  },
+  {
+    "category_id": "C101",
+    "parent_id": "C001",
+    "name": "早餐",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C102",
+    "parent_id": "C001",
+    "name": "午餐",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C103",
+    "parent_id": "C001",
+    "name": "晚餐",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C104",
+    "parent_id": "C001",
+    "name": "零食饮料",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C002",
+    "parent_id": "",
+    "name": "交通",
+    "category_type": "支出",
+    "budget_controlled": true,
+    "status": "有效"
+  },
+  {
+    "category_id": "C201",
+    "parent_id": "C002",
+    "name": "公交地铁",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C202",
+    "parent_id": "C002",
+    "name": "打车",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C003",
+    "parent_id": "",
+    "name": "学习",
+    "category_type": "支出",
+    "budget_controlled": true,
+    "status": "有效"
+  },
+  {
+    "category_id": "C301",
+    "parent_id": "C003",
+    "name": "书籍",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C302",
+    "parent_id": "C003",
+    "name": "课程",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C303",
+    "parent_id": "C003",
+    "name": "打印",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C004",
+    "parent_id": "",
+    "name": "生活",
+    "category_type": "支出",
+    "budget_controlled": true,
+    "status": "有效"
+  },
+  {
+    "category_id": "C401",
+    "parent_id": "C004",
+    "name": "日用品",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C402",
+    "parent_id": "C004",
+    "name": "通信",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C005",
+    "parent_id": "",
+    "name": "娱乐",
+    "category_type": "支出",
+    "budget_controlled": true,
+    "status": "有效"
+  },
+  {
+    "category_id": "C501",
+    "parent_id": "C005",
+    "name": "电影",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C502",
+    "parent_id": "C005",
+    "name": "游戏",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C503",
+    "parent_id": "C005",
+    "name": "其他娱乐",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C006",
+    "parent_id": "",
+    "name": "医疗",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C601",
+    "parent_id": "C006",
+    "name": "药品",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C007",
+    "parent_id": "",
+    "name": "其他支出",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C701",
+    "parent_id": "C007",
+    "name": "其他",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C008",
+    "parent_id": "",
+    "name": "服装",
+    "category_type": "支出",
+    "budget_controlled": true,
+    "status": "有效"
+  },
+  {
+    "category_id": "C801",
+    "parent_id": "C008",
+    "name": "衣物",
+    "category_type": "支出",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C011",
+    "parent_id": "",
+    "name": "生活费",
+    "category_type": "收入",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C111",
+    "parent_id": "C011",
+    "name": "家庭给予",
+    "category_type": "收入",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C012",
+    "parent_id": "",
+    "name": "兼职",
+    "category_type": "收入",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C112",
+    "parent_id": "C012",
+    "name": "家教",
+    "category_type": "收入",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C013",
+    "parent_id": "",
+    "name": "奖学金",
+    "category_type": "收入",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C131",
+    "parent_id": "C013",
+    "name": "校级奖学金",
+    "category_type": "收入",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C014",
+    "parent_id": "",
+    "name": "其他收入",
+    "category_type": "收入",
+    "budget_controlled": false,
+    "status": "有效"
+  },
+  {
+    "category_id": "C141",
+    "parent_id": "C014",
+    "name": "其他",
+    "category_type": "收入",
+    "budget_controlled": false,
+    "status": "有效"
+  }
+]

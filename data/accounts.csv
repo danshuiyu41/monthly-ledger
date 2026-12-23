@@ -1,0 +1,5 @@
+account_id,name,account_type,opening_balance,current_balance,status
+A001,现金,现金,200.00,46.00,启用
+A002,银行卡,储蓄卡,3000.00,14751.00,启用
+A003,支付宝,电子钱包,500.00,5639.90,启用
+A004,微信零钱,电子钱包,2500.00,389.00,启用
